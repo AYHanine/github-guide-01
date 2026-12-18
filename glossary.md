@@ -10,3 +10,4 @@
 
 5. **Merge:** The process of combining changes from different branches.
 6. **Clone:** A copy of a repository on your computer.
+   
