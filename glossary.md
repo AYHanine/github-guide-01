@@ -9,3 +9,4 @@
 4. **Pull Request:** A request to review and merge changes from one branch into another.
 
 5. **Merge:** The process of combining changes from different branches.
+
